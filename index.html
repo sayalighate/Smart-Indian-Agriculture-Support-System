@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Indian Agriculture</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🌾 AgriSmart</div>
+    <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <p class="tagline">Natural & Organic</p>
+        <h1>Smart Solutions for Indian Farmers</h1>
+        <p>
+            Helping farmers with crop planning, rainfall impact awareness,
+            agriculture news, government schemes, and profit calculation.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="card" id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>🌱 Crop Recommendation System</li>
+        <li>💰 Farmer Profit Calculator</li>
+        <li>🌧️ Crop Loss Estimation Due to Rainfall</li>
+        <li>📢 Government Scheme Awareness</li>
+    </ul>
+</section>
+
+<!-- CROP RECOMMENDATION -->
+<section class="card">
+    <h2>Crop Recommendation</h2>
+
+    <label>Season</label>
+    <select id="season">
+        <option value="">Select</option>
+        <option value="kharif">Kharif</option>
+        <option value="rabi">Rabi</option>
+        <option value="zaid">Zaid</option>
+    </select>
+
+    <label>Soil Type</label>
+    <select id="soil">
+        <option value="">Select</option>
+        <option value="alluvial">Alluvial</option>
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+    </select>
+
+    <button onclick="recommendCrop()">Recommend Crop</button>
+    <p id="result"></p>
+</section>
+
+<!-- PROFIT CALCULATOR -->
+<section class="card">
+    <h2>Farmer Profit Calculator</h2>
+
+    <label>Land Area (acres)</label>
+    <input type="number" id="land">
+
+    <label>Cost per Acre (₹)</label>
+    <input type="number" id="cost">
+
+    <label>Expected Income (₹)</label>
+    <input type="number" id="income">
+
+    <button onclick="calculateProfit()">Calculate</button>
+    <p id="profit"></p>
+</section>
+
+<!-- RAINFALL LOSS -->
+<section class="card">
+    <h2>🌧️ Crop Loss Due to Rainfall</h2>
+
+    <label>Rainfall Condition</label>
+    <select id="rainCondition">
+        <option value="">Select</option>
+        <option value="heavy">Heavy Rainfall</option>
+        <option value="low">Low / No Rainfall</option>
+        <option value="normal">Normal Rainfall</option>
+    </select>
+
+    <label>Expected Income (₹)</label>
+    <input type="number" id="expectedIncome">
+
+    <button onclick="calculateLoss()">Calculate Loss</button>
+    <p id="lossResult"></p>
+</section>
+
+<!-- NEWS -->
+<section class="card" id="news">
+    <h2>🌧️ Agriculture News & Rainfall Impact</h2>
+
+    <ul class="news-list">
+        <li>
+            <strong>Maharashtra:</strong> Heavy rainfall damaged crops across 41 lakh acres.
+            <a href="https://timesofindia.indiatimes.com/city/pune/rain-damages-crops-spread-over-41-lakh-acres-in-29-maharashtra-districts-this-monsoon-minister-promises-assistance-for-farmers/articleshow/123930095.cms"
+               target="_blank">Read more</a>
+        </li>
+
+        <li>
+            <strong>Goa:</strong> Heavy rains affected more than 4,000 farmers.
+            <a href="https://timesofindia.indiatimes.com/city/goa/heavy-rain-in-2025-hit-4136-farmers-legislators-told/articleshow/126512173.cms"
+               target="_blank">Read more</a>
+        </li>
+
+        <li>
+            <strong>Karnataka:</strong> Untimely rainfall damaged coffee crops.
+            <a href="https://timesofindia.indiatimes.com/city/mysuru/rain-washes-away-coffee-beans-in-malnad-region/articleshow/126532052.cms"
+               target="_blank">Read more</a>
+        </li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section class="card" id="contact">
+    <h2>Contact</h2>
+    <p><strong>Creator:</strong> Sayali Ghate</p>
+
+    <p>
+        🔗 LinkedIn:
+        <a href="https://www.linkedin.com/in/sayali-ghate-76157225a" target="_blank">
+            linkedin.com/in/sayali-ghate
+        </a>
+    </p>
+
+    <p>
+        📧 Email:
+        <a href="mailto:ghatesayali9@gmail.com">
+            ghatesayali9@gmail.com
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Smart Indian Agriculture Support System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
